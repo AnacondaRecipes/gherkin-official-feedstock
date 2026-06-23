@@ -1,4 +1,4 @@
-{% set version = "29.0.0" %}
+{% set version = "41.0.0" %}
 {% set name = "gherkin-official" %}
 
 package:
@@ -7,9 +7,9 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name | replace('-', '_') }}-{{ version }}.tar.gz
-    sha256: dbea32561158f02280d7579d179b019160d072ce083197625e2f80a6776bb9eb
+    sha256: 3e63a45c6daa43a25b159cdfd84c9703c2956c0736fe42119501a441c151b3db
   - url: https://github.com/cucumber/gherkin/archive/refs/tags/v{{ version }}.tar.gz
-    sha256: 52f0a6c7f0057c72e9934eba3e43a651a3791e81624191f559cdebf101b8db66
+    sha256: e0ab8d1d19b508ebd6f5dfa1eff37725e61e54d8d7e04bf36eb6d176b7b26ef8
     folder: gh_src
 
 build:
@@ -44,7 +44,7 @@ about:
   license_family: MIT
   summary: Gherkin parser/compiler for Python
   description: |
-    Gherkin uses a set of special keywords to give structure and meaning to executable specifications. 
+    Gherkin uses a set of special keywords to give structure and meaning to executable specifications.
     Each keyword is translated to many spoken languages; in this reference we'll use English.
   dev_url: https://github.com/cucumber/gherkin
   doc_url: https://cucumber.io/docs/gherkin
