@@ -29,6 +29,7 @@ requirements:
 test:
   source_files:
     - gh_src/python
+    - gh_src/testdata
   imports:
     - gherkin
   requires:
