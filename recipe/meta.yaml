@@ -47,7 +47,7 @@ about:
   license_family: MIT
   summary: Gherkin parser/compiler for Python
   description: |
-    Gherkin uses a set of special keywords to give structure and meaning to executable specifications. 
+    Gherkin uses a set of special keywords to give structure and meaning to executable specifications.
     Each keyword is translated to many spoken languages; in this reference we'll use English.
   dev_url: https://github.com/cucumber/gherkin
   doc_url: https://cucumber.io/docs/gherkin
